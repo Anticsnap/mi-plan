@@ -1,6 +1,6 @@
 // Con internet usa siempre la versión más nueva; sin señal (o muy lenta), la última guardada.
-const CACHE = 'mi-plan-v1';
-const FILES = ['./', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png'];
+const CACHE = 'mi-plan-v2';
+const FILES = ['./', 'manifest.webmanifest', 'icono-192.png', 'icono-512.png', 'lector.js', 'lector.wasm'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
